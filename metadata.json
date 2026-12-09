@@ -1,0 +1,6 @@
+{
+  "name": "Mevsim",
+  "description": "Gerçek zamanlı hava durumu, saatlik ve 7 günlük tahminler, akıllı yaşam ipuçları ve yapay zekâ destekli kişisel kombin önerileri.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
